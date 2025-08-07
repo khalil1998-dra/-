@@ -1,0 +1,5 @@
+{
+  "name": "Matajer - Online Store Platform",
+  "description": "An application for browsing and creating online stores, inspired by the provided UI mockups. It features store discovery, creation, and a dashboard for store management.",
+  "requestFramePermissions": []
+}
